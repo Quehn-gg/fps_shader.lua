@@ -93,7 +93,7 @@ if parentGui then
     local fpsLabel = Instance.new("TextLabel")
     fpsLabel.Name = "FPSLabel"
     fpsLabel.Size = UDim2.new(0, 80, 0, 20)
-    fpsLabel.Position = UDim2.new(1, -145, 0, 32)
+    fpsLabel.Position = UDim2.new(1, -175, 0, 30)
     fpsLabel.BackgroundTransparency = 1
     fpsLabel.TextXAlignment = Enum.TextXAlignment.Right
     fpsLabel.Font = Enum.Font.RobotoMono
@@ -106,7 +106,7 @@ if parentGui then
     local pingLabel = Instance.new("TextLabel")
     pingLabel.Name = "PingLabel"
     pingLabel.Size = UDim2.new(0, 85, 0, 20)
-    pingLabel.Position = UDim2.new(1, -65, 0, 32)
+    pingLabel.Position = UDim2.new(1, -95, 0, 30)
     pingLabel.BackgroundTransparency = 1
     pingLabel.TextXAlignment = Enum.TextXAlignment.Right
     pingLabel.Font = Enum.Font.RobotoMono

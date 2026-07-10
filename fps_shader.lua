@@ -9,8 +9,8 @@ local CoreGui = game:GetService("CoreGui")
 local chromaEnabled = true
 
 Lighting.GlobalShadows = false
-Lighting.Brightness = 0.5
-Lighting.ClockTime = 6 
+Lighting.Brightness = 1.2
+Lighting.ClockTime = 14 
 settings().Rendering.QualityLevel = Enum.QualityLevel.Level01
 
 Lighting.Ambient = Color3.fromRGB(80, 80, 85)
